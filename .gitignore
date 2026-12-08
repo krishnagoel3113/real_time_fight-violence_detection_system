@@ -1,0 +1,4 @@
+Data/
+.vscode/
+__pycache__/
+*.pyc
